@@ -1,2 +1,2 @@
-Welcome to the ZADACHA- wiki!
+Welcome to the ZADACHA-
 nie sme edna malka glutnica i si tursim vulchici. molq da sa pod 10 godini i ako moje si pusnete mustak zahtoto sme fenove na skakalec!🐺🐺🐺🦗🦗🦗🦗
